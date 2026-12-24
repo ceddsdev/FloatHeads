@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Secondary floating bubble shadow -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M68,26m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- Primary Messenger-style bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,30C34.5,30 22,41.2 22,55c0,7.8 4.1,14.8 10.5,19.4L30,85l11.2,-5.4C44,80.2 46.9,80.5 50,80.5c15.5,0 28,-11.2 28,-25.5S65.5,30 50,30z" />
+    <!-- Lightning-spark accent -->
+    <path
+        android:fillColor="#0084FF"
+        android:pathData="M45,62l5,-11h7l-5,11h5L45,73l3,-11z" />
+</vector>

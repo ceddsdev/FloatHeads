@@ -1,0 +1,14 @@
+<resources>
+    <color name="fh_bg">#0C0F16</color>
+    <color name="fh_surface">#151A25</color>
+    <color name="fh_surface_elevated">#1D2433</color>
+    <color name="fh_border">#283247</color>
+    <color name="fh_primary">#0084FF</color>
+    <color name="fh_primary_dark">#0063CC</color>
+    <color name="fh_accent">#7C4DFF</color>
+    <color name="fh_text_primary">#F4F7FC</color>
+    <color name="fh_text_secondary">#9AA5BC</color>
+    <color name="fh_success">#22C55E</color>
+    <color name="fh_warning">#F59E0B</color>
+    <color name="fh_danger">#EF4444</color>
+</resources>

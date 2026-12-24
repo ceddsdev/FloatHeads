@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FloatHeads</string>
+    <string name="hero_subtitle">Messenger-style floating bubbles for your favorite web apps, notes, and quick tools.</string>
+    <string name="start_bubbles">Start Floating Bubble</string>
+    <string name="stop_bubbles">Stop Floating Bubble</string>
+    <string name="add_shortcut">Add Shortcut</string>
+</resources>

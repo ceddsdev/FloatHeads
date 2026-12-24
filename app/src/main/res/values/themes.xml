@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.FloatHeads" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/fh_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/fh_accent</item>
+        <item name="android:windowBackground">@color/fh_bg</item>
+        <item name="android:statusBarColor">@color/fh_bg</item>
+        <item name="android:navigationBarColor">@color/fh_bg</item>
+    </style>
+</resources>
